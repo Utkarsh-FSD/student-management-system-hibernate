@@ -27,4 +27,4 @@ A menu-driven console application built in Java that performs batch insert and f
 ## How to Run
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/Utkarsh-FSD/Hibernate-orm.git](https://github.com/Utkarsh-FSD/Hibernate-orm.git)
+   git clone [https://github.com/Utkarsh-FSD/student-management-system-hibernate.git](https://github.com/Utkarsh-FSD/student-management-system-hibernate.git)
