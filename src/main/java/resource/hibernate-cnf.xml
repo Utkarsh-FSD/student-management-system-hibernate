@@ -39,7 +39,7 @@
 
         <!-- Automatically Create/Update Database Tables -->
         <property name="hbm2ddl.auto">
-            update
+           create
         </property>
         
         
